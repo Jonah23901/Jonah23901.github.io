@@ -17,14 +17,25 @@ function moveScenery() {
 }
 function generateLevel() {
   // TODO 3: Generate the current level's game objects
-  for(var i = 0; i < currentLevel.gameObjects.length; i++){
-    var currentObject
+  for(var t = 0; t < currentLevel.gameObjects.length; t++){
+    var currentObject = currentLevel.gameObjects[t]
+    alert(create(currentObject))
   }
 }
 
 function create(obj) {
   // TODO 4: Create a game object based on its type and kind
-}
+  if(obj.type === "obstacle"){
+    
+  }else if(obj.type === "enemy"){
+
+  }else if(obj.type === "powerup"){
+  
+  }else if(obj.type === "goal"){
+
+  }else if(obj.type === "platform")  
+
+  }
 
 function filterObjects(type) {
   // TODO 5: Return only the game objects of the specified type
