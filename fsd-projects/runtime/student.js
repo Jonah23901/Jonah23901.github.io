@@ -26,15 +26,15 @@ function generateLevel() {
 function create(obj) {
   // TODO 4: Create a game object based on its type and kind
   if(obj.type === "obstacle"){
-    
+    make(obj)
   }else if(obj.type === "enemy"){
-
+make(obj)
   }else if(obj.type === "powerup"){
-  
+  make(obj)
   }else if(obj.type === "goal"){
-
-  }else if(obj.type === "platform")  
-
+make(obj)
+  }else if(obj.type === "platform") {
+make(obj)
   }
 
 function filterObjects(type) {
@@ -55,4 +55,5 @@ function handleHallebotGenericCollisions() {
 
 function triggerLevelTransition() {
   // TODO 10: Transition to the next level or show win screen
+}
 }
