@@ -3,7 +3,7 @@
 const LEVELS = [
   {
     name: "Level 1",
-    speed: 4,
+    speed: 3,
     gameObjects: [
       { type: "obstacle", kind: "spikes", x: 1600, y: groundY },
       { type: "obstacle", kind: "spikes", x: 1000, y: groundY },
@@ -81,12 +81,20 @@ const LEVELS = [
       },
 
       { type: "goal", kind: "flag", x: 2750, y: groundY },
-
-      
-
+    
     ],
   },
-  
+  {
+     name: "Level 3: the finale",
+     speed: 6,
+      gameObjects: [{ type: "platform", kind: "basicPlatform", x: 600, y: groundY - 60 },
+      {type: "goal", kind: "flag", x: 1000, y: groundY},
+      {type: "enemy", kind: "bug", x: 1000, y: groundY},
+       { type: "obstacle", kind: "spikes", x: 850, y: groundY },
+        { type: "powerup", kind: "healthUp", x: 300, y: groundY - 50 },
+      ]
+      }
+      
 ];
 
 let currentLevel = LEVELS[0];

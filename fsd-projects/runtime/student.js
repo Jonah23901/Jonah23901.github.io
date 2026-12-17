@@ -69,8 +69,8 @@ function handleProjectileCollisions() {
         if (isCollidingWithProjectile(currentObject, currentProjectile) === true) {
             handleProjectileObjectCollision(j, i)
         }
+      }
     }
-}
   }
 
 
@@ -79,7 +79,7 @@ function handleHallebotGenericCollisions() {
   for(var i = 0; i < gameObjects.length; i++){
     var currentObject = gameObjects[i];
     if(currentObject.type !== "platform"){
-      if(isGenericCollision(currentObject) === true){
+      if(isGenericCollision(currentObject)){
         handleHallebotGenericCollision(i)
       }
     }
