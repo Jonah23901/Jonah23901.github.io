@@ -3,7 +3,7 @@
 const LEVELS = [
   {
     name: "Level 1",
-    speed: 2,
+    speed: 4,
     gameObjects: [
       { type: "obstacle", kind: "spikes", x: 1600, y: groundY },
       { type: "obstacle", kind: "spikes", x: 1000, y: groundY },
@@ -43,40 +43,50 @@ const LEVELS = [
     name: "Level 2",
     speed: 4,
     gameObjects: [
-      { type: "obstacle", kind: "spikes", x: 100, y: groundY },
-      { type: "obstacle", kind: "spikes", x: 100, y: groundY },
-      { type: "obstacle", kind: "spikes", x: 100, y: groundY },
-      { type: "obstacle", kind: "spikes", x: 100, y: groundY },
-      
-      { type: "enemy", kind: "bug", x: 300, y: groundY },
+      { type: "obstacle", kind: "spikes", x: 500, y: groundY },
+      { type: "obstacle", kind: "spikes", x: 550, y: groundY },
+      { type: "obstacle", kind: "spikes", x: 600, y: groundY },
+      { type: "obstacle", kind: "spikes", x: 650, y: groundY },
+      { type: "obstacle", kind: "spikes", x: 700, y: groundY },
+      { type: "obstacle", kind: "spikes", x: 750, y: groundY },
+      { type: "obstacle", kind: "spikes", x: 800, y: groundY },
+      { type: "obstacle", kind: "spikes", x: 850, y: groundY },
+      { type: "obstacle", kind: "spikes", x: 900, y: groundY },
+      { type: "obstacle", kind: "spikes", x: 950, y: groundY },
+      { type: "obstacle", kind: "spikes", x: 1000, y: groundY },
+      { type: "enemy", kind: "bug", x: 855, y: groundY - 90},
       { type: "powerup", kind: "healthUp", x: 200, y: groundY - 50 },
-      { type: "platform", kind: "basicPlatform", x : 100, y: groundY - 20},
+      { type: "platform", kind: "basicPlatform", x : 495, y: groundY - 40},
       {
         type: "platform",
         kind: "basicPlatform",
-        x: 800,
-        y: groundY - 100,
+        x: 700,
+        y: groundY - 40,
         contactHealthChange: -5,
       },
-      { type: "platform", kind: "basicPlatform", x: 600, y: groundY - 60 },
+      { type: "platform", kind: "basicPlatform", x: 905, y: groundY - 40 },
       {
         type: "platform",
         kind: "basicPlatform",
-        x: 10000000,
-        y: groundY - 40,
+        x: 1010,
+        y: groundY - 0,
         contactHealthChange: -10,
       },
       {
         type: "platform",
         kind: "basicPlatform",
-        x: 1200,
+        x: 1115,
         y: groundY - 80,
         hp: 0,
       },
 
-      { type: "goal", kind: "flag", x: 2250, y: groundY },
+      { type: "goal", kind: "flag", x: 2750, y: groundY },
+
+      
+
     ],
   },
+  
 ];
 
 let currentLevel = LEVELS[0];
